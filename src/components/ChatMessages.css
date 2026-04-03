@@ -1,0 +1,6 @@
+.Chat-messages-column{
+        flex-grow: 1;
+        overflow: scroll;
+        scrollbar-width: none;
+        margin-top: 20px;
+      }
